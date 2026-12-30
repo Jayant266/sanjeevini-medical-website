@@ -1,171 +1,202 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sanjeevini Medical & General Stores</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sanjeevini Medical & General Stores in Shiggaon, Karnataka. Medicines, printing, Xerox and lamination services on New Bus Stand Road.">
+  <meta name="theme-color" content="#168b50">
+  <title>Sanjeevini Medical &amp; General Stores | Shiggaon</title>
+  <link rel="preconnect" href="https://wa.me">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Pharmacy",
+    "name": "Sanjeevini Medical & General Stores",
+    "description": "Pharmacy and general store offering medicines, printing, Xerox and lamination services.",
+    "telephone": "+91-85538-85538",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Opp. Urban Bank, Near Bingapur Computers, New Bus Stand Road",
+      "addressLocality": "Shiggaon",
+      "postalCode": "581205",
+      "addressRegion": "Karnataka",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "09:00",
+      "closes": "21:30"
+    }],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Store Services",
+      "itemListElement": [
+        {"@type": "OfferCatalog", "name": "Medicines"},
+        {"@type": "OfferCatalog", "name": "Printing"},
+        {"@type": "OfferCatalog", "name": "Xerox"},
+        {"@type": "OfferCatalog", "name": "Lamination"}
+      ]
+    },
+    "paymentAccepted": "Cash, UPI (PhonePe, Google Pay, Paytm)"
+  }
+  </script>
 </head>
 <body>
-    <!-- HERO SECTION WITH CAROUSEL -->
-    <header class="hero">
-        <div class="carousel-container">
-            <div class="carousel-wrapper">
-                <img src="images/shop1.avif" class="carousel-slide active" alt="Shop front">
-                <img src="images/shop3.avif" class="carousel-slide" alt="shop shelves">
-                <img src="images/shop2.avif" class="carousel-slide" alt="Shop interior">
-                <img src="images/shop4.jpg" class="carousel-slide" alt="Shop counter">
-            </div>
-            <div class="carousel-overlay"></div>
-        </div>
+  <!-- The shop name and subtitle intentionally remain over the carousel. -->
+  <header class="hero">
+    <div class="top-controls">
+      <label class="language-label" for="languageSelect" data-i18n="languageLabel">Language</label>
+      <select id="languageSelect" class="language-select" aria-label="Choose language">
+        <option value="en">English</option>
+        <option value="kn">ಕನ್ನಡ</option>
+      </select>
+    </div>
 
-        <div class="hero-content">
-            <h1 class="hero-title">Sanjeevini Medical & General Stores</h1>
-            <p class="hero-subtitle">Your trusted pharmacy</p>
-        </div>
+    <div class="carousel-container" aria-label="Photos of Sanjeevini Medical & General Stores">
+      <div class="carousel-wrapper">
+        <img src="images/shop1.avif" class="carousel-slide active" alt="Sanjeevini Medical & General Stores shop exterior on New Bus Stand Road, Shiggaon" width="1600" height="900" fetchpriority="high">
+        <img src="images/shop3.avif" class="carousel-slide" alt="Medicine shelves inside Sanjeevini Medical & General Stores, Shiggaon" width="1600" height="900" loading="lazy">
+        <img src="images/shop2.avif" class="carousel-slide" alt="Interior of Sanjeevini Medical & General Stores near New Bus Stand Road, Shiggaon" width="1600" height="900" loading="lazy">
+        <img src="images/shop4.avif" class="carousel-slide" alt="Service counter at Sanjeevini Medical & General Stores, Shiggaon" width="1600" height="900" loading="lazy">
+      </div>
+      <div class="carousel-overlay"></div>
+    </div>
 
-        <!-- Carousel dots -->
-        <div class="carousel-dots">
-            <button class="dot active-dot" aria-label="Slide 1"></button>
-            <button class="dot" aria-label="Slide 2"></button>
-            <button class="dot" aria-label="Slide 3"></button>
-            <button class="dot" aria-label="Slide 4"></button>
-        </div>
-    </header>
+    <div class="hero-content">
+      <p class="hero-eyebrow" data-i18n="heroEyebrow">Your neighbourhood store in Shiggaon</p>
+      <h1 class="hero-title" data-i18n="shopName">Sanjeevini Medical &amp; General Stores</h1>
+      <p class="hero-subtitle" data-i18n="heroSubtitle">Your trusted pharmacy</p>
+      <div class="hero-tagline">
+        <span class="tag" data-i18n="tagMedicines">Medicines</span>
+        <span class="tag" data-i18n="tagPrinting">Printing</span>
+        <span class="tag" data-i18n="tagXerox">Xerox</span>
+        <span class="tag" data-i18n="tagLamination">Lamination</span>
+      </div>
+    </div>
 
-    <!-- CTA BUTTONS -->
-    <section class="cta-section">
-        <a href="https://wa.me/918553885538" target="_blank" rel="noopener" class="btn btn-primary">
-            <span class="btn-icon">💬</span> Chat on WhatsApp
-        </a>
-        <a href="https://maps.app.goo.gl/exMzBn8GKZGEe5h49" target="_blank" rel="noopener" class="btn btn-secondary">
-            <span class="btn-icon">📍</span> Get Directions
-        </a>
-    </section>
+    <div class="carousel-dots" aria-label="Choose shop photo">
+      <button class="dot active-dot" type="button" aria-label="Slide 1" aria-current="true"></button>
+      <button class="dot" type="button" aria-label="Slide 2"></button>
+      <button class="dot" type="button" aria-label="Slide 3"></button>
+      <button class="dot" type="button" aria-label="Slide 4"></button>
+    </div>
+  </header>
 
-    <!-- SERVICES SECTION -->
+  <!-- Main hero actions stay below the carousel. -->
+  <div class="cta-section">
+    <a class="btn btn-primary" href="https://wa.me/918553885538?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20medicines." target="_blank" rel="noopener noreferrer">
+      <span class="btn-icon" aria-hidden="true">💬</span><span data-i18n="heroMedicineCta">WhatsApp for Medicines</span>
+    </a>
+    <a class="btn btn-secondary" href="https://maps.app.goo.gl/exMzBn8GKZGEe5h49" target="_blank" rel="noopener noreferrer">
+      <span class="btn-icon" aria-hidden="true">📍</span><span data-i18n="directions">Get Directions</span>
+    </a>
+  </div>
+
+  <main>
     <section id="services" class="services">
-        <div class="section-header">
-            <h2>Our Services</h2>
-            <p class="section-subtitle">Everything you need in one place</p>
-        </div>
-
-        <div class="service-grid">
-            <div class="service-card">
-                <div class="card-icon">💊</div>
-                <h3>Medicines</h3>
-                <p>All medical prescriptions available. Quality assured medicines from trusted brands.</p>
-                <a href="https://wa.me/918553885538" class="card-link">Inquire →</a>
-            </div>
-
-            <div class="service-card">
-                <div class="card-icon">📄</div>
-                <h3>Printing</h3>
-                <p>Professional document and file printing. Quick turnaround, affordable rates.</p>
-                <a href="https://wa.me/918553885538" class="card-link">Send Document →</a>
-            </div>
-
-            <div class="service-card">
-                <div class="card-icon">📑</div>
-                <h3>Xerox</h3>
-                <p>Fast and clear photocopy services. Black & white and color options available.</p>
-                <a href="https://wa.me/918553885538" class="card-link">Get Started →</a>
-            </div>
-
-            <div class="service-card">
-                <div class="card-icon">🪪</div>
-                <h3>Lamination</h3>
-                <p>Protect your documents with professional lamination. Long-lasting & affordable.</p>
-                <a href="https://wa.me/918553885538" class="card-link">Protect Now →</a>
-            </div>
-        </div>
+      <div class="section-header">
+        <h2 data-i18n="servicesTitle">Our Services</h2>
+        <p class="section-subtitle" data-i18n="servicesSubtitle">Everything you need in one place</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="card-icon" aria-hidden="true">💊</div>
+          <h3 data-i18n="medicinesTitle">Medicines</h3>
+          <p data-i18n="medicinesDesc">Prescription medicines and everyday healthcare essentials from trusted brands.</p>
+          <a class="card-link" href="https://wa.me/918553885538?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20medicines." target="_blank" rel="noopener noreferrer" data-i18n="medicineInquire">Enquire on WhatsApp →</a>
+        </article>
+        <article class="service-card">
+          <div class="card-icon" aria-hidden="true">📄</div>
+          <h3 data-i18n="printingTitle">Printing</h3>
+          <p data-i18n="printingDesc">Document and file printing with quick turnaround.</p>
+          <a class="card-link" href="https://wa.me/918553885538?text=Hello%2C%20I%20would%20like%20to%20send%20a%20document%20for%20printing." target="_blank" rel="noopener noreferrer" data-i18n="sendDocument">Send document →</a>
+        </article>
+        <article class="service-card">
+          <div class="card-icon" aria-hidden="true">📑</div>
+          <h3 data-i18n="xeroxTitle">Xerox</h3>
+          <p data-i18n="xeroxDesc">Clear photocopies in black and white or colour.</p>
+          <a class="card-link" href="https://wa.me/918553885538?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20Xerox%20services." target="_blank" rel="noopener noreferrer" data-i18n="xeroxEnquire">Enquire now →</a>
+        </article>
+        <article class="service-card">
+          <div class="card-icon" aria-hidden="true">🪪</div>
+          <h3 data-i18n="laminationTitle">Lamination</h3>
+          <p data-i18n="laminationDesc">Protect your important documents with lamination.</p>
+          <a class="card-link" href="https://wa.me/918553885538?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20lamination." target="_blank" rel="noopener noreferrer" data-i18n="laminationEnquire">Enquire now →</a>
+        </article>
+      </div>
     </section>
 
-    <!-- HOW IT WORKS -->
     <section class="how-it-works">
-        <div class="section-header">
-            <h2>How It Works</h2>
-            <p class="section-subtitle">Simple 3-step process</p>
-        </div>
+      <div class="section-header">
+        <h2 data-i18n="howTitle">How It Works</h2>
+        <p class="section-subtitle" data-i18n="howSubtitle">Choose the service you need</p>
+      </div>
+      <div class="workflow-grid">
+        <article class="workflow-card">
+          <div class="workflow-heading"><span class="workflow-icon" aria-hidden="true">💊</span><h3 data-i18n="medicineFlowTitle">Ordering Medicines</h3></div>
+          <ol class="workflow-steps">
+            <li><span class="step-number">1</span><div><h4 data-i18n="medStep1Title">Message us</h4><p data-i18n="medStep1Desc">Contact the store on WhatsApp and share a clear photo of your prescription, if applicable.</p></div></li>
+            <li><span class="step-number">2</span><div><h4 data-i18n="medStep2Title">We check availability</h4><p data-i18n="medStep2Desc">We will confirm medicine availability and any applicable details with you.</p></div></li>
+            <li><span class="step-number">3</span><div><h4 data-i18n="medStep3Title">Visit and collect</h4><p data-i18n="medStep3Desc">Visit the shop to complete your purchase and collect the medicines.</p></div></li>
+          </ol>
+          <a class="btn btn-primary workflow-cta" href="https://wa.me/918553885538?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20medicines." target="_blank" rel="noopener noreferrer" data-i18n="medicineFlowCta">WhatsApp for Medicines</a>
+        </article>
 
-        <div class="steps-container">
-            <div class="step-card">
-                <div class="step-number">1</div>
-                <h3>Send on WhatsApp</h3>
-                <p>Share your document photo on WhatsApp with details</p>
-            </div>
-
-            <div class="step-arrow">→</div>
-
-            <div class="step-card">
-                <div class="step-number">2</div>
-                <h3>We Prepare</h3>
-                <p>We process and prepare your print professionally</p>
-            </div>
-
-            <div class="step-arrow">→</div>
-
-            <div class="step-card">
-                <div class="step-number">3</div>
-                <h3>Pick Up</h3>
-                <p>Collect from our shop at your convenience</p>
-            </div>
-        </div>
+        <article class="workflow-card">
+          <div class="workflow-heading"><span class="workflow-icon" aria-hidden="true">🖨️</span><h3 data-i18n="printFlowTitle">Sending Files for Print / Xerox</h3></div>
+          <ol class="workflow-steps">
+            <li><span class="step-number">1</span><div><h4 data-i18n="printStep1Title">Send your file</h4><p data-i18n="printStep1Desc">Share your document on WhatsApp and mention the print or Xerox requirements.</p></div></li>
+            <li><span class="step-number">2</span><div><h4 data-i18n="printStep2Title">We prepare it</h4><p data-i18n="printStep2Desc">We review the instructions and prepare your print or photocopies.</p></div></li>
+            <li><span class="step-number">3</span><div><h4 data-i18n="printStep3Title">Pick it up</h4><p data-i18n="printStep3Desc">Visit the shop and collect your completed documents.</p></div></li>
+          </ol>
+          <a class="btn btn-primary workflow-cta" href="https://wa.me/918553885538?text=Hello%2C%20I%20would%20like%20to%20send%20a%20document%20for%20printing%20or%20Xerox." target="_blank" rel="noopener noreferrer" data-i18n="printFlowCta">WhatsApp for Print / Xerox</a>
+        </article>
+      </div>
     </section>
 
-    <!-- CONTACT SECTION -->
     <section id="contact" class="contact">
-        <div class="section-header">
-            <h2>Visit Us</h2>
-        </div>
-
-        <div class="contact-grid">
-            <div class="contact-card">
-                <h3>📍 Location</h3>
-                <p>Opp. Urban Bank<br>Near Bingapur Computers<br>New Bus Stand Road<br>Shiggaon - 581205</p>
-                <a href="https://maps.app.goo.gl/exMzBn8GKZGEe5h49" target="_blank" rel="noopener" class="btn btn-secondary">
-                    Open in Maps
-                </a>
-            </div>
-
-            <div class="contact-card">
-                <h3>📞 Call or Message</h3>
-                <p class="phone-number">+91 85538 85538</p>
-                <p class="contact-info">Available Daily</p>
-                <div class="contact-buttons">
-                    <a href="tel:+918553885538" class="btn btn-outline">
-                        Call
-                    </a>
-                    <a href="https://wa.me/918553885538" target="_blank" rel="noopener" class="btn btn-primary">
-                        WhatsApp
-                    </a>
-                </div>
-            </div>
-        </div>
+      <div class="section-header"><h2 data-i18n="visitTitle">Visit Us</h2><p class="section-subtitle" data-i18n="visitSubtitle">We look forward to serving you</p></div>
+      <div class="contact-grid">
+        <article class="contact-card">
+          <h3 data-i18n="locationTitle">📍 Location</h3>
+          <p>Opp. Urban Bank<br>Near Bingapur Computers<br>New Bus Stand Road<br>Shiggaon - 581205<br>Haveri, Karnataka</p>
+          <a href="https://maps.app.goo.gl/exMzBn8GKZGEe5h49" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="openMaps">Open in Maps</a>
+        </article>
+        <article class="contact-card">
+          <h3 data-i18n="callMessageTitle">📞 Call or Message</h3>
+          <a class="phone-number" href="tel:+918553885538">+91 85538 85538</a>
+          <p class="contact-info"><span class="status-badge" id="storeStatus" role="status" aria-live="polite">Checking store hours…</span><br><span data-i18n="hoursText">Daily, 9:00 AM – 9:30 PM (IST)</span></p>
+          <div class="contact-buttons">
+            <a href="tel:+918553885538" class="btn btn-outline" data-i18n="call">Call</a>
+            <a href="https://wa.me/918553885538" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="whatsapp">WhatsApp</a>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <!-- MOBILE BOTTOM ACTION BAR -->
-    <nav class="mobile-action-bar" aria-label="Quick actions">
-        <a href="tel:+918553885538" class="action-btn" title="Call">
-            <span>📞</span>
-            <span>Call</span>
-        </a>
-        <a href="https://wa.me/918553885538" target="_blank" rel="noopener" class="action-btn" title="WhatsApp">
-            <span>💬</span>
-            <span>Chat</span>
-        </a>
-        <a href="https://maps.app.goo.gl/exMzBn8GKZGEe5h49" target="_blank" rel="noopener" class="action-btn" title="Directions">
-            <span>📍</span>
-            <span>Map</span>
-        </a>
-    </nav>
+    <section class="trust-section" aria-labelledby="trustTitle">
+      <div class="trust-inner">
+        <div><h2 id="trustTitle" data-i18n="trustTitle">Store Information</h2><p class="pharmacist-line"><strong data-i18n="pharmacistLabel">Registered Pharmacist:</strong> BASANAGOUDA NAGANAGOUDRA</p><p class="prescription-note" data-i18n="prescriptionNote">Schedule H / prescription medicines are dispensed only against a valid doctor's prescription.</p></div>
+        <div class="payment-info"><h3 data-i18n="paymentsTitle">Accepted Payments</h3><p data-i18n="paymentsDesc">UPI (PhonePe, Google Pay, Paytm) and Cash</p><div class="payment-chips"><span>UPI</span><span>PhonePe</span><span>Google Pay</span><span>Paytm</span><span data-i18n="cash">Cash</span></div></div>
+      </div>
+    </section>
+  </main>
 
-    <!-- FOOTER -->
-    <footer class="footer">
-        <p>&copy; 2024 Sanjeevini Medical & General Stores. All rights reserved.</p>
-        <p class="footer-small">Built with care for our community</p>
-    </footer>
+  <nav class="mobile-action-bar" aria-label="Quick actions">
+    <a href="tel:+918553885538" class="action-btn"><span aria-hidden="true">📞</span><span data-i18n="call">Call</span></a>
+    <a href="https://wa.me/918553885538?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20medicines." target="_blank" rel="noopener noreferrer" class="action-btn"><span aria-hidden="true">💊</span><span data-i18n="medicineShort">Medicine</span></a>
+    <a href="https://wa.me/918553885538?text=Hello%2C%20I%20would%20like%20to%20send%20a%20document%20for%20printing%20or%20Xerox." target="_blank" rel="noopener noreferrer" class="action-btn"><span aria-hidden="true">🖨️</span><span data-i18n="printShort">Print</span></a>
+    <a href="https://maps.app.goo.gl/exMzBn8GKZGEe5h49" target="_blank" rel="noopener noreferrer" class="action-btn"><span aria-hidden="true">📍</span><span data-i18n="directionsShort">Directions</span></a>
+  </nav>
 
-    <script src="script.js"></script>
+  <footer class="footer">
+    <p>© <span id="currentYear">2026</span> Sanjeevini Medical &amp; General Stores. <span data-i18n="rights">All rights reserved.</span></p>
+    <p class="footer-small" data-i18n="footerLine">Built with care for our community</p>
+  </footer>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
